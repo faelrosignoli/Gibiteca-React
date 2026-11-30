@@ -1,7 +1,7 @@
 {
  "version": 1,
- "atualizadoEm": 1795830909242,
- "updated": "2026-11-28T01:55:09.242Z",
+ "atualizadoEm": 1796044741068,
+ "updated": "2026-11-30T13:19:01.068Z",
  "obras": [
   {
    "id": 1,
@@ -13607,6 +13607,27 @@
    "status": "biblioteca",
    "urgencia": false,
    "valorPago": 63.76,
+   "valorRetorno": 0,
+   "lido": false,
+   "nota": 0
+  },
+  {
+   "id": 635,
+   "nome": "As Escapadas do Senhor Lopez",
+   "tipo": "avulso",
+   "origem": "nacional",
+   "editora": "Risco",
+   "pais": "",
+   "adulto": false,
+   "tags": [],
+   "resenha": "",
+   "tipoEdicao": "",
+   "imagem": null,
+   "roteirista": "Carlos Trillo",
+   "desenhista": "Horacio Altuna",
+   "status": "wishlist",
+   "urgencia": false,
+   "valorPago": 0,
    "valorRetorno": 0,
    "lido": false,
    "nota": 0
