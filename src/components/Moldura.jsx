@@ -1,5 +1,6 @@
 import { AnimatePresence, motion } from 'framer-motion'
 import { FADE, MOLA_GAVETA } from '../lib/motion.js'
+import { useTravaScroll } from '../lib/travaScroll.js'
 
 /* A MOLDURA DOS MODAIS — o véu, o cartão, a entrada e a saída.
  *
@@ -23,6 +24,7 @@ export default function Moldura({
   aberto, onFechar, children,
   z = 'z-[60]', largura = 'sm:max-w-[460px]', altura = '', fechaFora = true,
 }) {
+  useTravaScroll(aberto)
   return (
     <AnimatePresence>
       {aberto && (

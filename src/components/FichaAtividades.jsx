@@ -1,4 +1,5 @@
 import { AnimatePresence, motion } from 'framer-motion'
+import { useTravaScroll } from '../lib/travaScroll.js'
 import { useEffect, useMemo, useState } from 'react'
 import { MOLA_GAVETA, FADE, MOLA_TOQUE } from '../lib/motion.js'
 import { useStore } from '../lib/store.jsx'
@@ -201,6 +202,7 @@ export default function FichaAtividades({ open, onClose }) {
   const { cloud } = useStore()
   const { itens, carregando, erro } = useFicha(cloud, open)
   const [filtro, setFiltro] = useState(null)
+  useTravaScroll(open)
 
   useEffect(() => {
     if (!open) return

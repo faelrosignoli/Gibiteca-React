@@ -1,6 +1,7 @@
 import { AnimatePresence, motion } from 'framer-motion'
 import { createContext, useCallback, useContext, useEffect, useRef, useState } from 'react'
 import { FADE, MOLA_GAVETA } from '../lib/motion.js'
+import { useTravaScroll } from '../lib/travaScroll.js'
 
 /* Perguntas e avisos do app, no lugar de confirm() e alert() do navegador.
  * Não fecha no clique fora, Esc responde "não" e o foco começa na saída
@@ -24,6 +25,7 @@ export function usePergunta() {
 
 export function PerguntaProvider({ children }) {
   const [pergunta, setPergunta] = useState(null)
+  useTravaScroll(!!pergunta)
   const responder = useRef(null)
 
   const fechar = useCallback((resposta) => {

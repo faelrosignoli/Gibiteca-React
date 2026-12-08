@@ -1,4 +1,5 @@
 import { AnimatePresence, motion, useDragControls } from 'framer-motion'
+import { useTravaScroll } from '../lib/travaScroll.js'
 import {
   MOLA_GAVETA, FADE, VOLTA_DO_ARRASTO, ELASTICO_DIREITA, ELASTICO_BAIXO,
   deveDispensar, useEhDesktop, usaMovimentoReduzido,
@@ -400,6 +401,7 @@ function BotaoFila({ naLista, cabe, compacto, rotulo, onClick }) {
 }
 
 export default function DetailSheet({ obra: obraAberta, onClose, onEdit, onDuplicar, onDesmembrar }) {
+  useTravaScroll(obraAberta)
   const { perguntar } = usePergunta()
   const { fixada, fixarObra, filters, fila, alternarFila, obras, upsertObra } = useStore()
 

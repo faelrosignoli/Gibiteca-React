@@ -1,4 +1,5 @@
 import { AnimatePresence, motion } from 'framer-motion'
+import { useTravaScroll } from '../lib/travaScroll.js'
 import { MOLA_CALMA, FADE } from '../lib/motion.js'
 import { useEffect, useRef, useState } from 'react'
 import { useStore } from '../lib/store.jsx'
@@ -47,6 +48,7 @@ function IconRelogio() {
 }
 
 export default function SearchOverlay({ open, onClose, onAbrirObra }) {
+  useTravaScroll(open)
   const { filters, setFilter, obras, verAdulto } = useStore()
   const inputRef = useRef(null)
 

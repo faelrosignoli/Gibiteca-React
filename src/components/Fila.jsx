@@ -1,4 +1,5 @@
 import { useState } from 'react'
+import { useTravaScroll } from '../lib/travaScroll.js'
 import { AnimatePresence, motion, Reorder, useDragControls } from 'framer-motion'
 import {
   MOLA_GAVETA, MOLA_TOQUE, FADE, VOLTA_DO_ARRASTO, ELASTICO_DIREITA,
@@ -235,6 +236,7 @@ function Linha({ item, aoLer, aoTirar, aoEditar }) {
 }
 
 export default function Fila({ open, onClose, onNotice, onEditar }) {
+  useTravaScroll(open)
   const { obras, fila, reordenarFila, removerDaFila, marcarLido } = useStore()
   const reduzido = usaMovimentoReduzido()
   const arrasto = useDragControls()

@@ -1,4 +1,5 @@
 import { useState, useMemo, useEffect, useRef, useCallback } from 'react'
+import { useTravaScroll } from '../lib/travaScroll.js'
 import { AnimatePresence, motion, useDragControls } from 'framer-motion'
 import {
   MOLA_GAVETA, FADE, VOLTA_DO_ARRASTO, ELASTICO_DIREITA,
@@ -469,6 +470,7 @@ function PopupLista({ aberto, lista, obras, onFechar, onSalvar }) {
 }
 
 export default function Listas({ open, onClose, onNotice, onEditar }) {
+  useTravaScroll(open)
   const { perguntar } = usePergunta()
   const { obras, listas, criarLista, renomearLista, apagarLista, alternarNaLista, alternarNumeracao, reordenarLista } = useStore()
   const reduzido = usaMovimentoReduzido()

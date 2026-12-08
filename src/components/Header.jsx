@@ -2,6 +2,7 @@ import { useRef, useState, useEffect, useLayoutEffect } from 'react'
 import { AnimatePresence, motion } from 'framer-motion'
 import { MOLA_TOQUE, MOLA_GAVETA, MOLA_CALMA, useEhDesktop } from '../lib/motion.js'
 import { useStore } from '../lib/store.jsx'
+import { useTravaScroll } from '../lib/travaScroll.js'
 import Marca from './Marca.jsx'
 import MarcaAlt from './MarcaAlt.jsx'
 
@@ -92,6 +93,9 @@ export default function Header({ onCloud, onConfig, onAjuda, onTema, onFila, onL
   const [menu, setMenu] = useState(false)
   const [alturaBarra, setAlturaBarra] = useState(0)
 
+  // menu de tela cheia no celular: trava o fundo (desktop é folha flutuante)
+  useTravaScroll(menu && !ehDesktop)
+
   /* A barra se enche de acento quando a página rola — e, SÓ NO CELULAR,
      também com o menu aberto.
 
@@ -139,14 +143,8 @@ export default function Header({ onCloud, onConfig, onAjuda, onTema, onFila, onL
     return () => document.removeEventListener('keydown', noEsc)
   }, [menu])
 
-  /* Menu aberto em tela cheia trava a rolagem do fundo: sem isso o dedo
-     arrasta a estante atrás do painel. */
-  useEffect(() => {
-    if (!menu || ehDesktop) return
-    const antes = document.body.style.overflow
-    document.body.style.overflow = 'hidden'
-    return () => { document.body.style.overflow = antes }
-  }, [menu, ehDesktop])
+  /* A trava da rolagem do fundo (menu de tela cheia no celular) mora no
+     useTravaScroll lá em cima — `overflow:hidden` não segura o toque no iOS. */
 
   /* RESTAURAR BACKUP NÃO MORA MAIS AQUI.
 

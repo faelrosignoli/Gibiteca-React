@@ -1,4 +1,5 @@
 import { AnimatePresence, motion, useDragControls } from 'framer-motion'
+import { useTravaScroll } from '../lib/travaScroll.js'
 import {
   MOLA_GAVETA, MOLA_TOQUE, FADE, VOLTA_DO_ARRASTO, ELASTICO_DIREITA,
   deveDispensar, usaMovimentoReduzido,
@@ -377,6 +378,7 @@ function SetaOrdem({ dir, onClick }) {
 const GRUPO = 'font-rotulo text-rotulo uppercase text-ink-faint'
 
 export default function FiltersDrawer({ open, onClose }) {
+  useTravaScroll(open)
   const { obras, filters, sort, total, setFilter, setSort, resetFilters, agrupar, setAgrupar } = useStore()
   const reduzido = usaMovimentoReduzido()
   // o arrasto sai só do cabeçalho: a lista de filtros precisa continuar rolando

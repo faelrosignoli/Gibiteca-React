@@ -252,6 +252,25 @@ export default function Pessoas({
             }}
             onKeyDown={noTeclado}
           />
+
+          {/* No celular não há Enter óbvio: sem isto, só clicar fora fecha o
+              nome digitado. Este botão confirma o que está no campo. Só aparece
+              com texto pendente. `onMouseDown` segura o foco pra não disparar o
+              onBlur antes do clique. */}
+          {texto.trim() && (
+            <button
+              type="button"
+              onMouseDown={e => e.preventDefault()}
+              onClick={() => { if (adicionar(texto)) setTexto(''); campo.current?.focus() }}
+              aria-label={`Confirmar ${texto.trim()}`}
+              title="Confirmar"
+              className="ml-auto w-7 h-7 shrink-0 rounded-full bg-moss text-sobre-acento
+                         flex items-center justify-center shadow-amb hover:bg-moss-2 transition-colors duration-200"
+            >
+              <svg className="w-[15px] h-[15px]" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                   strokeWidth="3" strokeLinecap="round" strokeLinejoin="round"><path d="M5 13l4 4L19 7" /></svg>
+            </button>
+          )}
         </div>
 
         <AnimatePresence>
