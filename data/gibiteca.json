@@ -1,7 +1,7 @@
 {
  "version": 1,
- "atualizadoEm": 1796959039141,
- "updated": "2026-12-11T03:17:19.141Z",
+ "atualizadoEm": 1796959065088,
+ "updated": "2026-12-11T03:17:45.088Z",
  "obras": [
   {
    "id": 1,
@@ -9403,10 +9403,11 @@
      "roteirista": "Jean Van Hamme",
      "desenhista": "Grzegorz Rosiński",
      "status": "wishlist",
-     "urgencia": false,
+     "urgencia": true,
      "valorPago": 0,
      "lido": false,
-     "nota": 0
+     "nota": 0,
+     "valorRetorno": 0
     },
     {
      "nome": "Thorgal — Vol. 2",
@@ -9414,10 +9415,11 @@
      "roteirista": "Jean Van Hamme",
      "desenhista": "Grzegorz Rosiński",
      "status": "wishlist",
-     "urgencia": false,
+     "urgencia": true,
      "valorPago": 0,
      "lido": false,
-     "nota": 0
+     "nota": 0,
+     "valorRetorno": 0
     },
     {
      "nome": "Thorgal — Vol. 3",
@@ -9425,10 +9427,11 @@
      "roteirista": "Jean Van Hamme",
      "desenhista": "Grzegorz Rosiński",
      "status": "wishlist",
-     "urgencia": false,
+     "urgencia": true,
      "valorPago": 0,
      "lido": false,
-     "nota": 0
+     "nota": 0,
+     "valorRetorno": 0
     },
     {
      "nome": "Thorgal — Vol. 4",
@@ -9436,10 +9439,11 @@
      "roteirista": "Jean Van Hamme",
      "desenhista": "Grzegorz Rosiński",
      "status": "wishlist",
-     "urgencia": false,
+     "urgencia": true,
      "valorPago": 0,
      "lido": false,
-     "nota": 0
+     "nota": 0,
+     "valorRetorno": 0
     }
    ],
    "imagem": "https://raw.githubusercontent.com/faelrosignoli/Gibiteca-React/main/covers/thorgal-515.jpg",
