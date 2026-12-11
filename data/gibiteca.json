@@ -1,7 +1,7 @@
 {
  "version": 1,
- "atualizadoEm": 1796958469883,
- "updated": "2026-12-11T03:07:49.883Z",
+ "atualizadoEm": 1796958526534,
+ "updated": "2026-12-11T03:08:46.534Z",
  "obras": [
   {
    "id": 1,
@@ -12364,7 +12364,7 @@
    "roteirista": "Darwyn Cooke",
    "desenhista": "Darwyn Cooke / Dave Stewart / Dave Bullock / Michael Cho / J. Bone",
    "status": "wishlist",
-   "urgencia": false,
+   "urgencia": true,
    "valorPago": 0,
    "lido": false,
    "nota": 0
