@@ -1,7 +1,7 @@
 {
  "version": 1,
- "atualizadoEm": 1796958933089,
- "updated": "2026-12-11T03:15:33.089Z",
+ "atualizadoEm": 1796958940041,
+ "updated": "2026-12-11T03:15:40.041Z",
  "obras": [
   {
    "id": 1,
@@ -747,7 +747,7 @@
    "roteirista": "Richard Malka",
    "desenhista": "Juan Giménez",
    "status": "wishlist",
-   "urgencia": false,
+   "urgencia": true,
    "valorPago": 0,
    "lido": false,
    "nota": 0
