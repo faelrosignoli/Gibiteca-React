@@ -1,7 +1,7 @@
 {
  "version": 1,
- "atualizadoEm": 1796959065088,
- "updated": "2026-12-11T03:17:45.088Z",
+ "atualizadoEm": 1796959083297,
+ "updated": "2026-12-11T03:18:03.297Z",
  "obras": [
   {
    "id": 1,
@@ -9467,10 +9467,11 @@
      "roteirista": "",
      "desenhista": "",
      "status": "wishlist",
-     "urgencia": false,
+     "urgencia": true,
      "valorPago": 0,
      "lido": false,
-     "nota": 0
+     "nota": 0,
+     "valorRetorno": 0
     }
    ],
    "origem": "nacional",
