@@ -1,7 +1,7 @@
 {
  "version": 1,
- "atualizadoEm": 1796958526534,
- "updated": "2026-12-11T03:08:46.534Z",
+ "atualizadoEm": 1796958867236,
+ "updated": "2026-12-11T03:14:27.236Z",
  "obras": [
   {
    "id": 1,
@@ -13262,7 +13262,7 @@
    "roteirista": "Marc-Antoine Mathieu",
    "desenhista": "Marc-Antoine Mathieu",
    "status": "wishlist",
-   "urgencia": false,
+   "urgencia": true,
    "valorPago": 0,
    "lido": false,
    "nota": 0
