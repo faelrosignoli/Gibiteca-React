@@ -1,7 +1,7 @@
 {
  "version": 1,
- "atualizadoEm": 1796959083297,
- "updated": "2026-12-11T03:18:03.297Z",
+ "atualizadoEm": 1797269847960,
+ "updated": "2026-12-14T17:37:27.960Z",
  "obras": [
   {
    "id": 1,
@@ -1115,17 +1115,19 @@
    "origem": "nacional",
    "editora": "Conrad",
    "pais": "França",
+   "adulto": false,
    "tags": [],
    "resenha": "",
+   "tipoEdicao": "",
    "imagem": "https://raw.githubusercontent.com/faelrosignoli/Gibiteca-React/main/covers/juan-solo-65.jpg",
    "roteirista": "Alejandro Jodorowsky",
-   "desenhista": "George Bess",
+   "desenhista": "Georges Bess",
    "status": "biblioteca",
    "urgencia": false,
    "valorPago": 81.5,
+   "valorRetorno": 0,
    "lido": false,
-   "nota": 0,
-   "valorRetorno": 0
+   "nota": 0
   },
   {
    "id": 66,
